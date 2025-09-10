@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteBase /laptop-shop/public/
+RewriteRule ^index\.html$ index.html [L]
+RewriteRule ^product\.html$ product.html [L]
+RewriteRule ^cart\.html$ cart.html [L]
+RewriteRule ^checkout\.html$ checkout.html [L]
+RewriteRule ^login\.html$ login.html [L]
+RewriteRule ^register\.html$ register.html [L]
